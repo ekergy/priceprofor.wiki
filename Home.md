@@ -1,4 +1,3 @@
-[TOC]
 ## Introducción.
 
 Priceprofor es un proyecto de observación y explotación de datos del [Mercado Ibérico de Electricidad](https://es.wikipedia.org/wiki/Mercado_eléctrico_de_España).
