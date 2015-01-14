@@ -4,7 +4,7 @@
 * [Componentes][componentes]
 
 
-[componentes]: https://github.com/myproject/wiki/componentes
+[componentes]: https://github.com/ekergy/priceprofor/wiki/componentes
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
