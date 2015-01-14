@@ -8,4 +8,4 @@
 * [Verver][verver]
 * [Verver][verver]
 
-[omieinfosys]:http://verver
+[omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
