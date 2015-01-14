@@ -1,4 +1,4 @@
-# My menu
+# Priceprofor
 * [Home][home]
 * [Technical documentation][techdocs]
 * [Componentes][componentes]
