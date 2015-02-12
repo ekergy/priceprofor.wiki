@@ -58,32 +58,32 @@ El sistema de información de Priceprofor esta dividido en varias componentes.
 
 ### Componentes del sistema de información priceprofor:
 
-#### [omelinfosys]():
+#### [omieinfosys]:
 
 Información disponibilizada por el **Operador de Mercado**. Procesamos la información en energía producida por tecnologías y precio del mercado diario, que además fija los valores del precio para los futuros negociados en otros mercados financieros.
 Tiene un carácter financiero aunque contiene, en su proceso de casacion de precios, restrinciones "a priori" del Operador de Sistema.
 
-Ver: [Espeficicaciones omelinfosys](componente_omelinfosys).
+Más información y especificaciones en [omieinfosys].
 
-#### [reeinfosys]():
+#### [reeinfosys]:
 Información disponibilizada por el **Operador de Sistema**. Tiene un caracter fisico-Ingenieril. La información se disponibiliza de forma agregada, ya que para el operador de sistema es necesario saber todas las unidades que están produciendo energía independientemente del mercado donde esa unidad la ha negociado.
 Esta página, además, disponibiliza alguna información que podemos considerar de *input* para el mercado:
  * Las previsiones de Demanda Horaria
  * y de la generación eólica.
 
-Ver: [Espeficicaciones reelinfosys](componente_omelinfosys)
+Más información y especificaciones en [reeinfosys].
 
-#### [unidadesinfosys](componente_unidadesinfosys):
+#### [unidadesinfosys]:
 La Información disponibilizada para las unidades de producción no esta centralizada. Aquí pretendemos gestionar dos tipos de información distinta: Unidades de producción y las ofertas que realizan. Hay que rellenar la información con varias fuentes.
 
-Ver: [Espeficicaciones unidadesinfosys](componente_unidadesinfosys)
+Más información y especificaciones en [unidadesinfosys].
 
 
-#### priceproforinfosys:
+#### [priceproforsys]:
 La Información de esta componente depende de los 3 primeros sistemas definidos anteriormente.
 La idea es uniformizar lo máximo de información y centralizarla para realizar los estudios necesarios y realizar previsiones y predicciones para el Mercado de Electricidad.
 
-Ver: [Espeficicaciones priceproforinfosys](componente_priceproforinfosys)
+Más información y especificaciones en [priceproforsys].
 
 
 #### Datos Geográficos y laboralidad del Calendário:
@@ -100,7 +100,7 @@ Ya tenemos metodología y los datos se pueden descargar fácilmente con la aplic
 
 Se ha realizado un estudio usando técnicas ARIMA y similares. [en breve disponibilizaremos los papers realizados].
 
-### ATWS:
+### HTWS:
 
 Se ha estudiado el Método Académico de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing).
 
