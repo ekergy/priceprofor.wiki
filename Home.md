@@ -88,7 +88,10 @@ Datos Hidrologicos y Meteorologicos: Información de Temperatura, reservas Hidr�
 La Información de esta componente depende de los sistemas definidos anteriormente.
 La idea es uniformizar lo máximo de información y centralizarla para realizar los estudios necesarios y realizar previsiones y predicciones para el Mercado de Electricidad. Esta componente es el punto de partida para los estudios realizados.
 
-Más información y especificaciones en [priceproforsys].
+#### [modellingsys]:
+Esta componente permite realizar estudios comparativos entre los modelos y los metodos predictivos que se incorporan en el proyecto. La idea es poder realizar comparativas y incluso combinaciones de los metodos estudiados. Además de realizar un back-testing a los modelos por forma que distintos modelos sean comparables y obtener un sistema de predicciones consistente y coherente para el Mercado Diario de Electricidad.
+
+Más información y especificaciones en [modellingsys].
 
 ### Disponibilizar los datos manejados con formato OPEN-Data:
 Ya tenemos metodología y los datos se pueden descargar fácilmente con la aplicación o usando directamente nuestra base de datos Mongodb. No falta crear la pagina y los procesos automatizados para que esta información este accesible dentro del formato Standard de Open-Data definido por la unión europea: http://open-data.europa.eu/en/data/
@@ -158,4 +161,5 @@ Este estudio tiene la posibilidad de usar heramientas como el el smedashboard y 
 [mibelcalendarsys]:https://github.com/ekergy/priceprofor/wiki/mibelcalendarsys
 [hidrometeosys]:https://github.com/ekergy/priceprofor/wiki/hidrometeosys
 [priceproforsys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
+[modellingsys]:https://github.com/ekergy/priceprofor/wiki/modellingsys
 [proyectos]:https://github.com/ekergy/priceprofor/wiki/proyectos
