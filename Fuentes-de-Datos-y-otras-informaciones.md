@@ -23,8 +23,7 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 
 # Otras páginas:
 
-El operador de Mercado disponibiliza una pagina para poder visualizar los resultados y descargar los mismos.
-[http://www.omie.es/files/flash/ResultadosMercado.swf].
+El operador de Mercado disponibiliza una [pagina](http://www.omie.es/files/flash/ResultadosMercado.swf) para poder visualizar los resultados y descargar los mismos. Ahi se pode consultar algunos agregados de información para el MIBEL, España y Portugal. Además la información esta disponible para descarga.
 
 En la web de la plataforma [Transperacy Platform](https://transparency.entsoe.eu) se puede consultar información de los mercado de Energía Europeos y de generación en cada Mercado.
 
