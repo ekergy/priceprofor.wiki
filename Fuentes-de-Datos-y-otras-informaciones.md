@@ -22,6 +22,10 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 #### Información por validar
 
 # Otras páginas:
+
+El operador de Mercado disponibiliza una pagina para poder visualizar los resultados y descargar los mismos.
+[http://www.omie.es/files/flash/ResultadosMercado.swf].
+
 En la web de la plataforma [Transperacy Platform](https://transparency.entsoe.eu) se puede consultar información de los mercado de Energía Europeos y de generación en cada Mercado.
 
 [Energizair](http://www.energizair.eu/) es un proyecto de observación de la generación renovable en paises europeos.
