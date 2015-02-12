@@ -2,6 +2,7 @@
 * [Home][home]
 * [Documentación del Código][rtd]
 * [Componentes][componentes]
+* [Modelos][modelos]
 * [Proyectos][Proyectos]
 
 [rtd]: http://priceprofor.readthedocs.org/en/latest/
