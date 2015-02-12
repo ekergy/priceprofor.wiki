@@ -1,5 +1,3 @@
-# Proyectos
-
 Estos son los proyectos que tenemos incubando para mejorar y llevar priceprofor a una versión beta.
 Los proyectos abarcan una amplia variedad de temas y de tecnologias. Desde investigación con los datos disponibles, integración de otras fuentes de datos o el desarrollo y explotación visual de la información.
 Siendo un proyecto opensource la tecnologia a usar será opensource. Cualquier colaboración es bienvenida.
