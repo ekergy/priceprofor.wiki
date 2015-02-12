@@ -29,6 +29,7 @@ Construción de Graficos de barras y de graficos de tartas.
 
 ### Integración de datos de las Unidades de producción:
 > Este proyecto contiene una componente de investigación que ya esta en marcha pero aún falta madurar el conocimiento para que podamos integrar los datos de una forma coherente con los sistemas de información de priceprofor.
+
 * El listado de unidades de producción esta disponible en la web de REE.
 * Los datos de las unidades de producción son disponibilizados en 3 meses de retraso en la web de OMIE.
 * La componente portuguesa del mercado disponibiliza dichos datos con 3 dias de retraso en la web de la REN.
