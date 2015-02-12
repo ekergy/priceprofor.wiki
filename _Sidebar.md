@@ -1,10 +1,10 @@
 # Priceprofor
 * [Home][home]
-* [Technical documentation][techdocs]
+* [Documentación del Código][rtd]
 * [Componentes][componentes]
 * [Proyectos][Proyectos]
 
-
+[rtd]: http://priceprofor.readthedocs.org/en/latest/
 [componentes]: https://github.com/ekergy/priceprofor/wiki/componentes
 [home]: https://github.com/ekergy/priceprofor/wiki
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
