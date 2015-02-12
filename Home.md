@@ -78,16 +78,17 @@ La Información disponibilizada para las unidades de producción no esta central
 
 Más información y especificaciones en [unidadesinfosys].
 
+#### [mibelcalendarsys]
+Diferenciación entre día laborable y festivo (Calendario y laboralidad en el Mibel). Esta componente aún no ha sido desarrollada ya que solamente hemos realizado estudios con la parte Española del mercado. Pero es interesante referenciar dicha componente ya que podrá ser muy util en trabajos futuros.
+
+#### [hidrometeosys]
+Datos Hidrologicos y Meteorologicos: Información de Temperatura, reservas Hidráulicas. Esta componente aún no ha sido desarrollada. Hace falta conseguir fuentes para esta información y realizar estudios para saber de como integrarla con los resultados del Mercado Diario.
 
 #### [priceproforsys]:
 La Información de esta componente depende de los 3 primeros sistemas definidos anteriormente.
 La idea es uniformizar lo máximo de información y centralizarla para realizar los estudios necesarios y realizar previsiones y predicciones para el Mercado de Electricidad.
 
 Más información y especificaciones en [priceproforsys].
-
-
-#### Datos Geográficos y laboralidad del Calendário:
-Información de Temperatura, reservas Hidráulicas, diferenciación entre día laborable y festivo. Esta parte la consideramos importante pero queremos consolidar los datos de Mercados antes de poder avanzar para esta tarea
 
 ### Disponibilizar los datos manejados con formato OPEN-Data:
 Ya tenemos metodología y los datos se pueden descargar fácilmente con la aplicación o usando directamente nuestra base de datos Mongodb. No falta crear la pagina y los procesos automatizados para que esta información este accesible dentro del formato Standard de Open-Data definido por la unión europea: http://open-data.europa.eu/en/data/
