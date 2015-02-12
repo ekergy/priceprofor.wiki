@@ -47,12 +47,14 @@ Ya tenemos 3 estudios realizados pero hasta ahora solamente se ha considerado el
 ### Disponibilización del software en el openstack de FI-WARE lab.
 ### Definición de los requisitos del proyecto priceprofor para fase beta.
 
+
 --------------------------
 ## Proyectos ya realizados
 
-### Recoga automatizada y diaria de la información del mercado diario.
-### Backend(CLI y API) para consulta de la información del mercado diario.
-### Modelado y Previsiones con la técnica del Alisado Exponencial Triple para series Temporales.
-### Modelado y Previsiones con la técnica del ARNN para series Temporales.
-### Visualización de los precios y Tecnologias del Mercado Diario. (Aplicacion Mobil)
+* Recoga automatizada y diaria de la información del mercado diario.
+* Backend(CLI y API) para consulta de la información del mercado diario.
+* Disponibilización la documentacion del Backend en readthedocs.org.
+* Modelado y Previsiones con la técnica del Alisado Exponencial Triple para series Temporales.
+* Modelado y Previsiones con la técnica del ARNN para series Temporales.
+* Visualización de los precios y Tecnologias del Mercado Diario. (Aplicacion Mobil)
 
