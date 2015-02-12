@@ -7,11 +7,11 @@
   - [reninfosys](https://github.com/ekergy/priceprofor/wiki/reninfosys)
   - [priceproforsys](https://github.com/ekergy/priceprofor/wiki/priceproforsys)
   - [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos)
+* [Datos][datosdelmercadodiario]
 * [Modelos][modelos]
   - [HWTES]
   - [ARNN]
 * [Proyectos][Proyectos]
-* [Datos][datosdelmercadodiario]
 
 [rtd]: http://priceprofor.readthedocs.org/en/latest/
 [documentacion]: https://github.com/ekergy/priceprofor/wiki/documentacion
