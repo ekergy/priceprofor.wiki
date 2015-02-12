@@ -7,6 +7,7 @@
 
 [rtd]: http://priceprofor.readthedocs.org/en/latest/
 [componentes]: https://github.com/ekergy/priceprofor/wiki/componentes
+[modelos]: https://github.com/ekergy/priceprofor/wiki/modelos
 [home]: https://github.com/ekergy/priceprofor/wiki
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
