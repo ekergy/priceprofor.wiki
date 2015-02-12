@@ -1,7 +1,11 @@
-Los datos del resultado del mercado diario de electricidad se pueden consultar para Portugal, España y MIBEL desde la pagina del operador de Mercado [omie](http://www.omie.es)
+Los datos del resultado del mercado diario de electricidad se pueden consultar para Portugal, España y MIBEL desde la pagina del operador de Mercado [omie](http://www.omie.es). Esta información ya es gestionada en el proyecto.
 
-En la pagina del operados de sistema español se puede consultar los datos relativamente al Mercado Diario España [ree](http://www.esios.ree.es/)
+En la pagina del operados de sistema español se puede consultar los datos relativamente al Mercado Diario España [ree](http://www.esios.ree.es/) Esta información ya es gestionada en el proyecto.
 
-El operador de sistema portugués tambien disponibiliza los resultados del Mercado Diario en su pagina web [mercados.ren](http://www.mercado.ren.pt/PT/Electr/Paginas/default.aspx)
+El operador de sistema portugués tambien disponibiliza los resultados del Mercado Diario en su pagina web [mercados.ren](http://www.mercado.ren.pt/PT/Electr/Paginas/default.aspx) Esta información no es aún gestionada en el proyecto.
 
-# Gestión de Datos en falta y de dias exceptionales
+En cada una de las paginas la información se disponibiliza para cada día. El proyecto priceprofor centraliza esa información y permite a los usuario descargar todos los datos del Operador de Mercado que hemos considerado relevantes desde 2011-01-01 hasta el día de disponibilidad de cada conjunto de datos.
+Algunos de los datos del operador de sistema español han cambiado su formato. Algún conjunto de datos solamente esta disponible desde 2014.
+
+
+
