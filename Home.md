@@ -85,8 +85,8 @@ Diferenciación entre día laborable y festivo (Calendario y laboralidad en el M
 Datos Hidrologicos y Meteorologicos: Información de Temperatura, reservas Hidráulicas. Esta componente aún no ha sido desarrollada. Hace falta conseguir fuentes para esta información y realizar estudios para saber de como integrarla con los resultados del Mercado Diario.
 
 #### [priceproforsys]:
-La Información de esta componente depende de los 3 primeros sistemas definidos anteriormente.
-La idea es uniformizar lo máximo de información y centralizarla para realizar los estudios necesarios y realizar previsiones y predicciones para el Mercado de Electricidad.
+La Información de esta componente depende de los sistemas definidos anteriormente.
+La idea es uniformizar lo máximo de información y centralizarla para realizar los estudios necesarios y realizar previsiones y predicciones para el Mercado de Electricidad. Esta componente es el punto de partida para los estudios realizados.
 
 Más información y especificaciones en [priceproforsys].
 
@@ -154,5 +154,8 @@ Este estudio tiene la posibilidad de usar heramientas como el el smedashboard y 
 [omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
 [reeinfosys]:https://github.com/ekergy/priceprofor/wiki/reeinfosys
 [reninfosys]:https://github.com/ekergy/priceprofor/wiki/reninfosys
+[unidadesinfosys]:https://github.com/ekergy/priceprofor/wiki/unidadesinfosys
+[mibelcalendarsys]:https://github.com/ekergy/priceprofor/wiki/mibelcalendarsys
+[hidrometeosys]:https://github.com/ekergy/priceprofor/wiki/hidrometeosys
 [priceproforsys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
 [proyectos]:https://github.com/ekergy/priceprofor/wiki/proyectos
