@@ -98,49 +98,6 @@ Ya tenemos metodología y los datos se pueden descargar fácilmente con la aplic
 
 > Propuesta de trabajo: Todos aquello que estén interesados en colaborar contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
 
-## Modelos Predictivos con el sistema de información de **Priceprofor**
-
-### ARIMA Modelados [Universidad]:
-
-Se ha realizado un estudio usando técnicas ARIMA y similares. [en breve disponibilizaremos los papers realizados].
-
-### HTWS:
-
-Se ha estudiado el Método Académico de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing).
-
-Se ha aplicado [este modelado](HWTES Mercado Diario Electrico) a los precios del mercado (con una vision de serie Temporal) para obtener un método predictivo. Este modelo está en backtesting.
-
-> Propuesta de trabajo: Aplicar el método de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing) con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
-
-
-### ARNN (redes neuronales)
-
-Se ha estudiado el Método Académico de [ARNN Auto Regressive Neural Network](ARNN Auto Regressive Neural Network).
-
-Se ha aplicado [este modelado](ARNN Mercado Diario Electrico) a los precios del mercado (con una vision de serie Temporal) para obtener un método predictivo. Este modelo está en backtesting.
-
-> Propuesta de trabajo: Aplicar el método de [ARNN Mercado Diario Electrico](ARNN Mercado Diario Electrico) con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
-
-### Modelo de los Vecinos:
-Este problema solo esta en formulación pero la idea para este método es construir una métrica que nos permita comparar días similares y construir previsiones de mercado usando combinaciones lineales de dichos días.
-
-> Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
-
-### Modelo de Lógica difusa:
-Este problema solo esta en formulación pero la idea para este método es construir reglas difusas coherentes con el funcionamiento del mercado para definir funciones de base para el modelado y cálculo de previsiones del Mercado Diario.
-
-> Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contate con <Hugo Marr​ão>(hmarrao@ekergy.es).
-
-### Algoritmo Genético y optimización:
-Este problema solo está en formulación pero la idea esta relacionada con el modelo de Logica difusa. La evolucion de cada función base de precio para las tecnologías en el Mercado Diario, son distintas para hora. Con esta analise se pretende establecer una métrica que permita entender esta evolución en el Mercado al largo del historico.
-
-> Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
-
-### Sistema de Analytics para el mercado:
-Pretendemos adicionar cálculos de Business Analytics (ej: agregado de volumen en dinero ...) para realizar estudios y informes con lo datos del mercado. La idea aqui es definir un modelo para los datos de priceprofor dentro del formato [OLAP](http://en.wikipedia.org/wiki/Online_analytical_processing).
-
-> Propuesta de trabajo: Ekergy está trabajando en este sistema. Todos aquello que estén interesados en colaborar contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
-
    
 # Priceprofor2:
 
