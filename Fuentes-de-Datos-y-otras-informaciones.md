@@ -10,5 +10,6 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 
 # Otras páginas:
 En la web de la plataforma [Transperacy Platform](https://transparency.entsoe.eu) se puede consultar información de los mercado de Energía Europeos y de generación en cada Mercado.
+
 [Energizair](http://www.energizair.eu/) es un proyecto de observación de la generación renovable en paises europeos.
 
