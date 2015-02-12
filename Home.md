@@ -1,5 +1,5 @@
 Esta wiki esta dedicada a la gestión de conocimiento del proyecto priceprofor.
-La documentación tecnica del código bien como su configuración se puede encontrar en [readthedocs](http://priceprofor.readthedocs.org/)
+La documentación tecnica del código bien como su configuración se puede encontrar en [Documentación del Código](http://priceprofor.readthedocs.org/)
 
 # PriceproforWIKI.
 
