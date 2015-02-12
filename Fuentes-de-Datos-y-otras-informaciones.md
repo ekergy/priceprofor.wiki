@@ -11,9 +11,15 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 
 ## Ficheros:
 
-# Información por validar
+# Relaciones entre las fuentes de datos
 
-## 
+## OMIE vs REE
+
+#### Información validada
+
+#### Información no coherente
+
+#### Información por validar
 
 # Otras páginas:
 En la web de la plataforma [Transperacy Platform](https://transparency.entsoe.eu) se puede consultar información de los mercado de Energía Europeos y de generación en cada Mercado.
