@@ -6,6 +6,11 @@
   - [Usar las componentes](http://priceprofor.readthedocs.org/en/latest/GettingStarted.html)
   - [Añadir modelos](http://priceprofor.readthedocs.org/en/latest/GettingStarted.html)
 * [Componentes][componentes]
+  -[omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
+  -[reeinfosys]:https://github.com/ekergy/priceprofor/wiki/reeinfosys
+  -[reninfosys]:https://github.com/ekergy/priceprofor/wiki/reninfosys
+  -[priceproforsys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
+  -[proyectos]:https://github.com/ekergy/priceprofor/wiki/proyectos
 * [Modelos][modelos]
   - [HWTES]
   - [ARNN]
