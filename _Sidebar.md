@@ -11,6 +11,7 @@
   - [HWTES]
   - [ARNN]
 * [Proyectos][Proyectos]
+* [Datos][datosdelmercadodiario]
 
 [rtd]: http://priceprofor.readthedocs.org/en/latest/
 [documentacion]: https://github.com/ekergy/priceprofor/wiki/documentacion
@@ -20,3 +21,4 @@
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
 [Proyectos]: https://github.com/ekergy/priceprofor/wiki/Proyectos
+[datosdelmercadodiario]: https://github.com/ekergy/priceprofor/wiki/datosdelmercadodiario
