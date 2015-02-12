@@ -14,11 +14,11 @@ Siendo un proyecto opensource la tecnologia a usar será opensource. Cualquier c
 * Modelado y Previsiones con la técnica del ARNN para series Temporales.
 * Visualización de los precios y Tecnologias del Mercado Diario. (Aplicacion Mobil)
 
-### ARIMA Modelados [Universidad]:
+#### ARIMA Modelados [Universidad]:
 
 Se ha realizado un estudio usando técnicas ARIMA y similares. [en breve disponibilizaremos los papers realizados].
 
-### HTWS:
+#### HTWS:
 
 Se ha estudiado el Método Académico de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing).
 
@@ -26,7 +26,7 @@ Se ha aplicado [este modelado](HWTES Mercado Diario Electrico) a los precios del
 
 > Propuesta de trabajo: Aplicar el método de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing) con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
 
-### ARNN (redes neuronales)
+#### ARNN (redes neuronales)
 
 Se ha estudiado el Método Académico de [ARNN Auto Regressive Neural Network](ARNN Auto Regressive Neural Network).
 
