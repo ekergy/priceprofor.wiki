@@ -6,11 +6,12 @@
   Componente relativa a la gestión y explotación de los datos liberados por el Operador de Sistema Español.
   
 * [reninfosys][reninfosys]: 
-  Componente relativa a la gestión y explotación de los datos liberados por el Operador de Sistema Portugués. COMPONENTE POR DESARROLLAR para los interesados: https://github.com/ekergy/priceprofor/wiki/proyectos o contactar responsable del repositorio.
+  Componente relativa a la gestión y explotación de los datos liberados por el Operador de Sistema Portugués. COMPONENTE POR DESARROLLAR para los interesados [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos) o contactar responsable del repositorio.
 
 * [priceproforsys][priceproforsys]: 
   Es una combinación de los datos disponibilizados por el operados de Mercado y los operadores de Sistema, por forma a tener un unico conjunto de información que se pueda usar para realizar estudios y otros [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos).
 
 [omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
 [reeinfosys]:https://github.com/ekergy/priceprofor/wiki/reeinfosys
-[reeinfosys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
+[priceproforsys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
+[proyectos]:https://github.com/ekergy/priceprofor/wiki/proyectos
