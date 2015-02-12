@@ -1,6 +1,6 @@
 # Priceprofor
 * [Home][home]
-* [Documentación del Código][rtd]
+* [Documentación del Código][documentacion]
   - [Instalación](http://priceprofor.readthedocs.org/en/latest/GettingStarted.html)
   - [Preparación de datos](http://priceprofor.readthedocs.org/en/latest/GettingStarted.html)
   - [Usar las componentes](http://priceprofor.readthedocs.org/en/latest/GettingStarted.html)
@@ -17,6 +17,7 @@
 * [Proyectos][Proyectos]
 
 [rtd]: http://priceprofor.readthedocs.org/en/latest/
+[documentacion]: https://github.com/ekergy/priceprofor/wiki/documentacion
 [componentes]: https://github.com/ekergy/priceprofor/wiki/componentes
 [modelos]: https://github.com/ekergy/priceprofor/wiki/modelos
 [home]: https://github.com/ekergy/priceprofor/wiki
