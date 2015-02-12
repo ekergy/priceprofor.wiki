@@ -150,7 +150,8 @@ También poder evaluar los efectos en el mercado por si una gran parte de los co
 Este estudio tiene la posibilidad de usar heramientas como el el smedashboard y smecoop.
 
 ----------------------------------------------------------------------------------------------------------------
-
-
-
-# ESTA WIKI CONTIENE MAS PAGINAS ASOCIADAS. CONSULTARLAS EN EL ENLACE: [WIKI / PAGES](https://bitbucket.org/ekergy/priceprofor/wiki/browse/)
+[omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
+[reeinfosys]:https://github.com/ekergy/priceprofor/wiki/reeinfosys
+[reninfosys]:https://github.com/ekergy/priceprofor/wiki/reninfosys
+[priceproforsys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
+[proyectos]:https://github.com/ekergy/priceprofor/wiki/proyectos
