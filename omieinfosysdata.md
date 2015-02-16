@@ -1,8 +1,8 @@
 Resultado del Mercado Diario de Electricdad:
 
-[Resultados España] ()
-[Resultados Portugal] ()
-[Resultados Mibel] ()
+* [Resultados España] ()
+* [Resultados Portugal] ()
+* [Resultados Mibel] ()
 
 #### Contenido de los datos:
 fecha,precio,ventas,
