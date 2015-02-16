@@ -15,38 +15,38 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 #### Contenido de los datos:
 fecha,precio,ventas,
 
-1. fecha: Formato YYYY-MM-DD HH:MM:SS
-2. Precio: 
+1. **Fecha**: Formato YYYY-MM-DD HH:MM:SS
+2. **Precio**: 
    Es el precio casado por el Mercado. Tambien se designa por precio de Referencia.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: €/MWh
            
-3. Ventas: 
+3. **Ventas**: 
    Es la Energia gestionada por el Mercado diario en España.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
 
-4. Total_Hidraulica: 
+4. **Total_Hidraulica**: 
    Es la Energia gestionada por el Mercado diario en España.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
 
-5. Total_Nuclear: 
+5. **Total_Nuclear**: 
    Es la Energia gestionada por el Mercado diario en España.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
 
-6. Total_TERMICA: 
+6. **Total_Termica**: 
    Es la Energia gestionada por el Mercado diario en España.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
 
-6. Total_REGIMEN_ESPECIAL: 
+7. **Total_Regimen_Especial**: 
    Es la Energia gestionada por el Mercado diario en España.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
 
-8. Total_REGIMEN_ORDINARIO_CON_PRIMA: 
+8. **Total_Reminen_ordinario_Con_Prima**: 
    Es la Energia gestionada por el Mercado diario en España.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
@@ -68,4 +68,3 @@ El operador de Mercado disponibiliza una [página](http://www.omie.es/files/flas
 En la web de la plataforma [Transperacy Platform](https://transparency.entsoe.eu) se puede consultar información de los mercado de Energía Europeos y de generación en cada Mercado.
 
 [Energizair](http://www.energizair.eu/) es un proyecto de observación de la generación renovable en paises europeos.
-
