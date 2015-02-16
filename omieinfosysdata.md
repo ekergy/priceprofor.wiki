@@ -39,7 +39,7 @@ fecha,precio,ventas,
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
 
-9. **Total_Reminen_ordinario_Con_Prima**: 
+9. **Total_Reminen_Ordinario_Con_Prima**: 
    Es la Energia gestionada por el Mercado diario en España.
    * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
    * Unidade: MWh
