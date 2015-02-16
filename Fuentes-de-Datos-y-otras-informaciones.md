@@ -17,9 +17,9 @@ fecha,precio,ventas,
 
 1. fecha: Formato YYYY-MM-DD HH:MM:SS
 2. Precio: 
-* Es el precio casado por el Mercado. Tambien se designa por precio de Referencia.
-* Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-* Unidade: €/MWh
+   * Es el precio casado por el Mercado. Tambien se designa por precio de Referencia.
+   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
+   * Unidade: €/MWh
            
 3. Ventas: * Es la Energia gestionada por el Mercado diario en España.
            * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
