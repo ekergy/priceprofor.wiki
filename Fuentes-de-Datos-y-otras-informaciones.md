@@ -9,47 +9,10 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 
 # Descarga de la información
 
-## Ficheros:
+## Ficheros: [omieinfodata]()
 
 ### Datos horarios OMIE Mercado Diario:
-#### Contenido de los datos:
-fecha,precio,ventas,
 
-1. **Fecha**: Formato YYYY-MM-DD HH:MM:SS
-2. **Precio**: 
-   Es el precio casado por el Mercado. Tambien se designa por precio de Referencia.
-   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-   * Unidade: €/MWh
-           
-3. **Ventas**: 
-   Es la Energia gestionada por el Mercado diario en España.
-   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-   * Unidade: MWh
-
-4. **Total_Hidraulica**: 
-   Es la Energia gestionada por el Mercado diario en España.
-   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-   * Unidade: MWh
-
-5. **Total_Nuclear**: 
-   Es la Energia gestionada por el Mercado diario en España.
-   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-   * Unidade: MWh
-
-6. **Total_Termica**: 
-   Es la Energia gestionada por el Mercado diario en España.
-   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-   * Unidade: MWh
-
-7. **Total_Regimen_Especial**: 
-   Es la Energia gestionada por el Mercado diario en España.
-   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-   * Unidade: MWh
-
-8. **Total_Reminen_ordinario_Con_Prima**: 
-   Es la Energia gestionada por el Mercado diario en España.
-   * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-   * Unidade: MWh
 
 # Relaciones entre las fuentes de datos
 
