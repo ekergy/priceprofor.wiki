@@ -11,6 +11,14 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 
 ## Ficheros:
 
+### Datos horarios OMIE Mercado Diario:
+#### Contenido de los datos:
+fecha,precio,ventas,
+
+1. fecha: formato YYYY-MM-DD HH:MM:SS
+
+
+
 # Relaciones entre las fuentes de datos
 
 ## OMIE vs REE
