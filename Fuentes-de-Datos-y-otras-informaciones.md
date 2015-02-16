@@ -16,13 +16,13 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 fecha,precio,ventas,
 
 1. fecha: Formato YYYY-MM-DD HH:MM:SS
-2. Precio: Es el precio casado por el Mercado. Tambien se designa por precio de Referencia.
-           formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-           Unidade: €/MWh
+2. Precio: * Es el precio casado por el Mercado. Tambien se designa por precio de Referencia.
+           * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
+           * Unidade: €/MWh
            
-3. Ventas: Es la Energia gestionada por el Mercado diario en España.
-           Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
-           Unidade: MWh
+3. Ventas: * Es la Energia gestionada por el Mercado diario en España.
+           * Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
+           * Unidade: MWh
 
 4. Total_Hidraulica: Es la Energia gestionada por el Mercado diario en España.
                      Formato: Valor con dos casa decimales (siendo el punto el separador de decimales)
