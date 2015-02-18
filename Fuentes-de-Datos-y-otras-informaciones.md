@@ -9,7 +9,7 @@ Algunos de los datos del operador de sistema español han cambiado su formato. A
 
 # Descarga de la información
 
-## Ficheros: [omieinfodata](https://github.com/ekergy/priceprofor/wiki/omieinfosysdata)
+## Ficheros: [omieinfosysdata](https://github.com/ekergy/priceprofor/wiki/omieinfosysdata)
 
 ### Datos horarios OMIE Mercado Diario:
 
