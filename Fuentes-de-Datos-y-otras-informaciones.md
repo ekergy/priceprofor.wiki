@@ -7,9 +7,10 @@ El operador de sistema portugués tambien disponibiliza los resultados del Merca
 En cada una de las paginas la información se disponibiliza para cada día. El proyecto priceprofor centraliza esa información y permite a los usuario descargar todos los datos del Operador de Mercado que hemos considerado relevantes desde 2011-01-01 hasta el día de disponibilidad de cada conjunto de datos.
 Algunos de los datos del operador de sistema español han cambiado su formato. Algún conjunto de datos solamente esta disponible desde 2014.
 
-# Descarga de la información
+## Componentes y Descarga de datos:
 
-## Ficheros: [omieinfosysdata](https://github.com/ekergy/priceprofor/wiki/omieinfosysdata)
+* [omieinfosysdata](https://github.com/ekergy/priceprofor/wiki/omieinfosysdata)
+* [reeinfosysdata](https://github.com/ekergy/priceprofor/wiki/reeinfosysdata)
 
 ### Datos horarios OMIE Mercado Diario:
 
