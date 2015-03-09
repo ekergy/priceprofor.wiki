@@ -17,6 +17,8 @@
   - [ARNN]
 * [Proyectos][Proyectos]
 
+* [OtrosProyectos][OtrosProyectos]
+
 [rtd]: http://priceprofor.readthedocs.org/en/latest/
 [documentacion]: https://github.com/ekergy/priceprofor/wiki/documentacion
 [componentes]: https://github.com/ekergy/priceprofor/wiki/componentes
@@ -29,3 +31,4 @@
 [omieinfosysdata]: https://github.com/ekergy/priceprofor/wiki/omieinfosysdata
 [reeinfosysdata]: https://github.com/ekergy/priceprofor/wiki/reeinfosysdata
 [priceproforsysdata]: https://github.com/ekergy/priceprofor/wiki/priceprofordata
+[OtrosProyectos]: https://github.com/ekergy/priceprofor/wiki/Paginas-y-Proyectos-Interesantes
