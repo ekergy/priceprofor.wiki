@@ -6,4 +6,5 @@ Existen páginas y proyectos relacionados con la generación y consumo de energ�
 
 * [http://generationkwh.es/](http://generationkwh.es/)  es una opción para impulsar proyectos de generación, y ofrecer una alternativa colectiva para superar la retirada de incentivos a los proyectos renovables y las barreras a la autoproducción individual.
 
+* [http://observatoriocriticodelaenergia.org/](http://observatoriocriticodelaenergia.org/)
 
