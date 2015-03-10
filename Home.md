@@ -1,7 +1,7 @@
 Esta wiki esta dedicada a la gestión de conocimiento del proyecto priceprofor.
 La documentación tecnica del código bien como su configuración se puede encontrar en [Documentación del Código](http://priceprofor.readthedocs.org/)
 
-
+![Google Analytics image tracking](https://ga-beacon.appspot.com/UA-56011126-3/ekergy/priceProforWiki?pixel)
 # PriceproforWIKI.
 
 Priceprofor es un proyecto de observación y explotación de datos del [Mercado Ibérico de Electricidad](https://es.wikipedia.org/wiki/Mercado_eléctrico_de_España).
