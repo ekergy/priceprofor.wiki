@@ -2,5 +2,5 @@ La informacion en la web de operador de sistema [ree](http://www.esios.ree.es/we
 
 "Acceso a los RESULTADOS" -> Acceso a ficheros
 
-En concreto obtenemos de esta web las variables siguientes Prevision Demanda, Prevision Eolica, Precio
+En concreto obtenemos de esta web las variables Prevision Demanda, Prevision Eolica, Precio
 
