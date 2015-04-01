@@ -15,6 +15,7 @@ Siendo un proyecto opensource la tecnologia a usar será opensource. Cualquier c
 #### ARIMA (modelados universidad):
 
 Se ha realizado un estudio usando técnicas ARIMA y similares.
+
 [en breve disponibilizaremos los papers realizados]
 
 #### HWTES (alisado exponencial)
@@ -38,10 +39,9 @@ La idea para este método es construir reglas difusas coherentes con el funciona
 
 > Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
 
-
+-----------------------------------
 ## Proyectos en Incubadora
 
------------------------------------
 ### Explotación visual de los datos:
 Las componentes de omieinfosys, reeinfosys priceproforsys y modellingsys estan desarrollados con un CLI y API y permiten consultar información aggregada y desglosada. Estos proyectos estan más orientados al desarrollo sobre estas APIs y CLIs. Eis un listado de algunos que ya tenemos en incudora
 
