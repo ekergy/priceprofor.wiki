@@ -2,7 +2,7 @@ Esta wiki esta dedicada a la gestión de conocimiento del proyecto priceprofor.
 La documentación tecnica del código bien como su configuración se puede encontrar en [Documentación del Código](http://priceprofor.readthedocs.org/)
 
 ![Google Analytics image tracking](https://ga-beacon.appspot.com/UA-56011126-3/ekergy/priceProforWiki?pixel)
-# PriceproforWIKI.
+## PriceproforWIKI.
 
 Priceprofor es un proyecto de observación y explotación de datos del [Mercado Ibérico de Electricidad](https://es.wikipedia.org/wiki/Mercado_eléctrico_de_España).
 
@@ -60,7 +60,7 @@ El sistema de información de Priceprofor abarca tareas como:
 
 El sistema de información de Priceprofor esta dividido en varias componentes.
 
-### Componentes del sistema de información priceprofor:
+## Componentes del sistema de información priceprofor:
 
 #### [omieinfosys]:
 
@@ -97,18 +97,18 @@ Esta componente permite realizar estudios comparativos entre los modelos y los m
 
 Más información y especificaciones en [modellingsys].
 
-### Disponibilizar los datos manejados con formato OPEN-Data:
+#### Disponibilizar los datos manejados con formato OPEN-Data:
 Ya tenemos metodología y los datos se pueden descargar fácilmente con la aplicación o usando directamente nuestra base de datos Mongodb. No falta crear la pagina y los procesos automatizados para que esta información este accesible dentro del formato Standard de Open-Data definido por la unión europea: http://open-data.europa.eu/en/data/
 
 > Propuesta de trabajo: Todos aquello que estén interesados en colaborar contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
 
    
-# Priceprofor2:
+## Priceprofor2:
 
 Una vez concluido el sistema de información de priceprofor, la creación de priceprofor2 es un paso natural para la área de las finanzas.
 Aquí la idea es procesar los resultados de los mercados de materia prima que usa la energía, sus contrataciones en Bolsa y la posible relación entre estrategias de las unidades productivas y los valores en bolsa de sus empresas matrices.
 
-# Estudio: Generación verde es posible¿?
+## Estudio: Generación verde es posible¿?
 
 Usando el sistema de información de priceprofor pretendemos verificar si de verdad las companias "verdes" estan haciendo lo que dicen hacer. El objetivo aqui no es regular la actividad de las comercializadoras (Las comercializadoras obtienen sus certificados) sino más bien conocer las estrategias que las comercializadoras siguen y exponer de una forma empirica lo que es ser 100% verde.
 También poder evaluar los efectos en el mercado por si una gran parte de los consumidores tuviera un contrato de este tipo (100%).
