@@ -3,6 +3,7 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 library(frbs)
 
 ##### Input data
+###### Datos de entrada. Usa el conjunto de datos GasFurnance.dt para luego dividir los datos en dos conjuntos, uno de entrenamiento y otro conjunto de datos de prueba.
 data(frbsData)
 
 data.train <- frbsData$GasFurnance.dt[1 : 204, ]
