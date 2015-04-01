@@ -6,5 +6,5 @@ La informacion en la web de operador de sistema [ree](http://www.esios.ree.es/we
 
 "Previsiones" -> "Prevision Produccion Eolica" -> "Prevision Produccion Eolica"
 
-Una vez seguidas las instruciones anteriores, se debe seleccionar un dia concreto, y darle al boto "Consultar"
+Una vez seguidas las instruciones anteriores, se debe seleccionar un dia concreto, y darle al boton "Consultar"
 
