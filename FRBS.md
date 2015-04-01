@@ -14,8 +14,8 @@ data.tst <- frbsData$GasFurnance.dt[205 : 292, 1 : 2]
 
 real.val <- matrix(frbsData$GasFurnance.dt[205 : 292, 3], ncol = 1)
 
-###### Define los intervalos de los datos
-range.data<-matrix(c(-2.716, 2.834, 45.6, 60.5, 45.6, 60.5), nrow=2)
+###### Definimos los intervalos de los datos en range.data
+range.data <- matrix(c(-2.716, 2.834, 45.6, 60.5, 45.6, 60.5), nrow=2)
 
 ##### Set the method and its parameters
 method.type <- "SBC"
