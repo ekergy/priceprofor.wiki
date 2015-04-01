@@ -14,23 +14,24 @@ Siendo un proyecto opensource la tecnologia a usar será opensource. Cualquier c
 
 #### ARIMA (modelados universidad):
 
-Se ha realizado un estudio usando técnicas ARIMA y similares. [en breve disponibilizaremos los papers realizados].
+Se ha realizado un estudio usando técnicas ARIMA y similares.
+[en breve disponibilizaremos los papers realizados]
 
 #### HWTES (alisado exponencial)
 
-Se ha estudiado el Método Académico de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing).
+Se ha estudiado el Método Académico de [HWTES Holt-Winters Triple Exponential Smoothing](https://github.com/ekergy/priceprofor/wiki/HWTES).
 
-Se ha aplicado [este modelado](HWTES Mercado Diario Electrico) a los precios del mercado (con una vision de serie Temporal) para obtener un método predictivo. Este modelo está en backtesting.
+Se ha aplicado este modelado a los precios del mercado (con una vision de serie temporal) para obtener un método predictivo. Este modelo está en backtesting.
 
-> Propuesta de trabajo: Aplicar el método de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing) con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
+> Propuesta de trabajo: Aplicar el método de HWTES con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
 
 #### ARNN (redes neuronales)
 
-Se ha estudiado el Método Académico de [ARNN Auto Regressive Neural Network](ARNN Auto Regressive Neural Network).
+Se ha estudiado el Método Académico de [ARNN Auto Regressive Neural Network](https://github.com/ekergy/priceprofor/wiki/ARNN).
 
-Se ha aplicado [este modelado](ARNN Mercado Diario Electrico) a los precios del mercado (con una vision de serie Temporal) para obtener un método predictivo. Este modelo está en backtesting.
+Se ha aplicado este modelado a los precios del mercado (con una vision de serie temporal) para obtener un método predictivo. Este modelo está en backtesting.
 
-> Propuesta de trabajo: Aplicar el método de [ARNN Mercado Diario Electrico](ARNN Mercado Diario Electrico) con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
+> Propuesta de trabajo: Aplicar el método de ARNN con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
 
 #### Modelo de Lógica difusa:
 La idea para este método es construir reglas difusas coherentes con el funcionamiento del mercado para definir funciones de base para el modelado y cálculo de previsiones del Mercado Diario.
