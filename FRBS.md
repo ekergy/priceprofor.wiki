@@ -54,11 +54,12 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 > print(bench)
 
 ###### Los residuos son los errores absolutos entre los valores real y predicho
-> residuals <- (y.real - y.pred)
-
 ###### Error Cuadratico Medio MSE
 ###### Raiz del Error Cuadratico Medio RMSE
 ###### Error Absoluto Porcentual Promedio Simétrico SMAPE
+
+> residuals <- (y.real - y.pred)
+
 > MSE <- mean(residuals^2)
 
 > RMSE <- sqrt(mean(residuals^2))
