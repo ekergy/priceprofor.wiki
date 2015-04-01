@@ -56,13 +56,13 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 ###### Los residuos son los errores absolutos entre los valores real y predicho
 > residuals <- (y.real - y.pred)
 
-###### Error Cuadratico Medio
+###### Error Cuadratico Medio MSE
+###### Raiz del Error Cuadratico Medio RMSE
+###### Error Absoluto Porcentual Promedio Simétrico SMAPE
 > MSE <- mean(residuals^2)
 
-###### Raiz del Error Cuadratico Medio
 > RMSE <- sqrt(mean(residuals^2))
 
-###### Error Absoluto Porcentual Promedio Simétrico
 > SMAPE <- mean(abs(residuals)/(abs(y.real) + abs(y.pred))/2)*100
 
 > err <- c(MSE, RMSE, SMAPE)
@@ -93,4 +93,3 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 > lines(x2, result.test[, 2], col="blue", type = "l")
 
 > par(op)
-
