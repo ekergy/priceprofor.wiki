@@ -1,4 +1,4 @@
-La Información de esta componente depende de los 3 primeros sistemas definidos anteriormente
+La Información de esta componente depende de los 3 primeros sistemas definidos:
   - [omieinfosys](https://github.com/ekergy/priceprofor/wiki/omieinfosys)
   - [reeinfosys](https://github.com/ekergy/priceprofor/wiki/reeinfosys)
   - [unidadesinfosys](https://github.com/ekergy/priceprofor/wiki/unidadesinfosys)
