@@ -47,16 +47,16 @@ Las componentes de omieinfosys, reeinfosys priceproforsys y modellingsys estan d
 
 #### Mapa de calor de los precios horarios del Mercado Diario
 * Mapa de calor del volumen en energia y precio de los resultado horarios
-* Mapa de calor del volumen en energia y precio de los resultado aggregados por dia
-* Mapa de calor del volumen en energia y precio de los resultado aggregados por semana
-* Mapa de calor del volumen en energia y precio de los resultado aggregados por mes
+* Mapa de calor del volumen en energia y precio de los resultado agregados por dia
+* Mapa de calor del volumen en energia y precio de los resultado agregados por semana
+* Mapa de calor del volumen en energia y precio de los resultado agregados por mes
 
 #### Visualización del Mix de Energia en el Mercado Diario
 Construción de Graficos de barras y de graficos de tartas.
 * Visualizacion del Mix de Energia horario.
-* Visualizacion del Mix de Energia aggregados por dia.
-* Visualizacion del Mix de Energia aggregados por semana.
-* Visualizacion del Mix de Energia aggregados por mes.
+* Visualizacion del Mix de Energia agregados por dia.
+* Visualizacion del Mix de Energia agregados por semana.
+* Visualizacion del Mix de Energia agregados por mes.
 
 #### Sistema Analytics para el mercado:
 Pretendemos adicionar cálculos de Business Analytics (ej: agregado de volumen en dinero ...) para realizar estudios y informes con lo datos del mercado. La idea aqui es definir un modelo para los datos de priceprofor dentro del formato [OLAP](http://en.wikipedia.org/wiki/Online_analytical_processing).
