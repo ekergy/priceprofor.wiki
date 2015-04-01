@@ -1,0 +1,1 @@
+La Información de esta componente depende de los 3 primeros sistemas definidos anteriormente. La idea es uniformizar lo máximo de información y centralizarla para realizar los estudios necesarios y realizar previsiones y predicciones para el Mercado de Electricidad.
