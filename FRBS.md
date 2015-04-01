@@ -4,6 +4,7 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 
 ##### Input data
 ###### Datos de entrada. Usa el conjunto de datos GasFurnance.dt para luego dividir los datos en dos conjuntos, uno de entrenamiento data.train y otro conjunto de datos de prueba data.tst.
+
 > data(frbsData)
 
 > data.train <- frbsData$GasFurnance.dt[1 : 204, ]
@@ -15,32 +16,40 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 > real.val <- matrix(frbsData$GasFurnance.dt[205 : 292, 3], ncol = 1)
 
 ###### Definimos los intervalos de los datos en range.data
+
 > range.data <- matrix(c(-2.716, 2.834, 45.6, 60.5, 45.6, 60.5), nrow=2)
 
 ##### Set the method and its parameters
 ###### Establecemos el método y sus parámetros, por ejemplo , utilizamos el método de agrupación sustractivo SBC que maneja las tareas de regresión
+
 > method.type <- "SBC"
 
 > control <- list(r.a = 0.5, eps.high = 0.5, eps.low = 0.15, name = "Sim-0")
 
 ##### Generate fuzzy model
 ###### Paso de aprendizaje: Generar un modelo FRBS
+
 > object <- frbs.learn(data.train, range.data, method.type, control)
 
 ##### Fitting step
+
 > res.fit <- predict(object, data.fit)
 
 ##### Predicting step
 ###### La predicción de un paso hacia delante: Predicción para datos nuevos
+
 > res.test <- predict(object, data.tst)
 
 ##### Display the FRBS model
+
 > summary(object.reg)
 
 ##### Plot the membership functions
+
 > plotMF(object.reg)
 
 ##### Error calculation
+
 > y.pred <- res.test
 
 > y.real <- real.val
@@ -75,6 +84,7 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 > print(err) 
 
 ##### Comparing between simulation and real data
+
 > op <- par(mfrow = c(2, 1))
 
 > x1 <- seq(from = 1, to = nrow(res.fit))
