@@ -12,7 +12,7 @@ Siendo un proyecto opensource la tecnologia a usar será opensource. Cualquier c
 * Modelado y Previsiones con la técnica del ARNN para series Temporales.
 * Visualización de los precios y Tecnologias del Mercado Diario. (Aplicacion Mobil)
 
-#### ARIMA Modelados [Universidad]:
+#### ARIMA (modelados universidad):
 
 Se ha realizado un estudio usando técnicas ARIMA y similares. [en breve disponibilizaremos los papers realizados].
 
