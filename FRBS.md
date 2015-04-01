@@ -1,6 +1,6 @@
 library(frbs)
 
-###### Input data
+##### Input data
 data(frbsData)
 
 data.train <- frbsData$GasFurnance.dt[1 : 204, ]
