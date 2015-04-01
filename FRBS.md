@@ -6,91 +6,91 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 ###### Datos de entrada. Usa el conjunto de datos GasFurnance.dt para luego dividir los datos en dos conjuntos, uno de entrenamiento data.train y otro conjunto de datos de prueba data.tst.
 data(frbsData)
 
-data.train <- frbsData$GasFurnance.dt[1 : 204, ]
+> data.train <- frbsData$GasFurnance.dt[1 : 204, ]
 
-data.fit <- data.train[, 1 : 2]
+> data.fit <- data.train[, 1 : 2]
 
-data.tst <- frbsData$GasFurnance.dt[205 : 292, 1 : 2]
+> data.tst <- frbsData$GasFurnance.dt[205 : 292, 1 : 2]
 
-real.val <- matrix(frbsData$GasFurnance.dt[205 : 292, 3], ncol = 1)
+> real.val <- matrix(frbsData$GasFurnance.dt[205 : 292, 3], ncol = 1)
 
 ###### Definimos los intervalos de los datos en range.data
-range.data <- matrix(c(-2.716, 2.834, 45.6, 60.5, 45.6, 60.5), nrow=2)
+> range.data <- matrix(c(-2.716, 2.834, 45.6, 60.5, 45.6, 60.5), nrow=2)
 
 ##### Set the method and its parameters
 ###### Establecemos el método y sus parámetros, por ejemplo , utilizamos el método de agrupación sustractivo SBC que maneja las tareas de regresión
-method.type <- "SBC"
+> method.type <- "SBC"
 
-control <- list(r.a = 0.5, eps.high = 0.5, eps.low = 0.15, name = "Sim-0")
+> control <- list(r.a = 0.5, eps.high = 0.5, eps.low = 0.15, name = "Sim-0")
 
 ##### Generate fuzzy model
 ###### Paso de aprendizaje: Generar un modelo FRBS
-object <- frbs.learn(data.train, range.data, method.type, control)
+> object <- frbs.learn(data.train, range.data, method.type, control)
 
 ##### Fitting step
-res.fit <- predict(object, data.fit)
+> res.fit <- predict(object, data.fit)
 
 ##### Predicting step
 ###### La predicción de un paso hacia delante: Predicción para datos nuevos
-res.test <- predict(object, data.tst)
+> res.test <- predict(object, data.tst)
 
 ##### Display the FRBS model
-summary(object.reg)
+> summary(object.reg)
 
 ##### Plot the membership functions
-plotMF(object.reg)
+> plotMF(object.reg)
 
 ##### Error calculation
-y.pred <- res.test
+> y.pred <- res.test
 
-y.real <- real.val
+> y.real <- real.val
 
-bench <- cbind(y.pred, y.real)
+> bench <- cbind(y.pred, y.real)
 
-colnames(bench) <- c("pred. val.", "real. val.")
+> colnames(bench) <- c("pred. val.", "real. val.")
 
-print("Comparison SBC Vs Real Value on Gas Furnace Data Set")
+> print("Comparison SBC Vs Real Value on Gas Furnace Data Set")
 
-print(bench)
+> print(bench)
 
 ###### Los residuos son los errores absolutos entre los valores real y predicho
-residuals <- (y.real - y.pred)
+> residuals <- (y.real - y.pred)
 
 ###### Error Cuadratico Medio
-MSE <- mean(residuals^2)
+> MSE <- mean(residuals^2)
 
 ###### Raiz del Error Cuadratico Medio
-RMSE <- sqrt(mean(residuals^2))
+> RMSE <- sqrt(mean(residuals^2))
 
 ###### Error Absoluto Porcentual Promedio Simétrico
-SMAPE <- mean(abs(residuals)/(abs(y.real) + abs(y.pred))/2)*100
+> SMAPE <- mean(abs(residuals)/(abs(y.real) + abs(y.pred))/2)*100
 
-err <- c(MSE, RMSE, SMAPE)
+> err <- c(MSE, RMSE, SMAPE)
 
-names(err) <- c("MSE", "RMSE", "SMAPE")
+> names(err) <- c("MSE", "RMSE", "SMAPE")
 
-print("Error Measurement: ")
+> print("Error Measurement: ")
 
-print(err) 
+> print(err) 
 
 ##### Comparing between simulation and real data
-op <- par(mfrow = c(2, 1))
+> op <- par(mfrow = c(2, 1))
 
-x1 <- seq(from = 1, to = nrow(res.fit))
+> x1 <- seq(from = 1, to = nrow(res.fit))
 
-result.fit <- cbind(data.train[, 3], res.fit)
+> result.fit <- cbind(data.train[, 3], res.fit)
 
-plot(x1, result.fit[, 1], col="red", main = "Gas Furnance: Fitting phase (the training data(red) Vs Sim. result(blue))", type = "l", ylab = "CO2")
+> plot(x1, result.fit[, 1], col="red", main = "Gas Furnance: Fitting phase (the training data(red) Vs Sim. result(blue))", type = "l", ylab = "CO2")
 
-lines(x1, result.fit[, 2], col="blue")
+> lines(x1, result.fit[, 2], col="blue")
 
-result.test <- cbind(real.val, res.test)
+> result.test <- cbind(real.val, res.test)
 
-x2 <- seq(from = 1, to = nrow(result.test))
+> x2 <- seq(from = 1, to = nrow(result.test))
 
-plot(x2, result.test[, 1], col="red", main = "Gas Furnance: Predicting phase (the Real Data(red) Vs Sim. result(blue))", type = "l", ylab = "CO2")
+> plot(x2, result.test[, 1], col="red", main = "Gas Furnance: Predicting phase (the Real Data(red) Vs Sim. result(blue))", type = "l", ylab = "CO2")
 
-lines(x2, result.test[, 2], col="blue", type = "l")
+> lines(x2, result.test[, 2], col="blue", type = "l")
 
-par(op)
+> par(op)
 
