@@ -22,22 +22,29 @@ El Mercado Minorista es donde entran las comercializadoras y los tomadores de co
 2. Análisis del Precio del Mercado Diario de Electricidad como serie Histórica [Alisado Exponencial HWTES](/ekergy/priceprofor/wiki/HWTES%20Holt-Winters%20Triple%20Exponential%20Smoothing) . Y en este enlace se explica como se ha utilizado el metodo 
 [HWTES aplicado al mercado](/ekergy/priceprofor/wiki/HWTES%20Mercado%20Diario%20Electrico)
 
+  - [HWTES](https://github.com/ekergy/priceprofor/wiki/HWTES)
+
 3. Análisis del Precio del Mercado Diario de Electricidad como serie Histórica [Redes Neuronales ARNN](/ekergy/priceprofor/wiki/ARNN%20Auto%20Regressive%20Neural%20Network) El codigo del paquete ARNN para R esta disponible en la seccion de descargas. Y en este enlace se explica como se ha utilizado el metodo 
 [ARNN aplicado al mercado](/ekergy/priceprofor/wiki/ARNN%20Mercado%20Diario%20Electrico)
 
-4. Base de datos de las tecnologías involucradas en el precio de casación [Tecnologías y Precios]
+  - [ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN)
 
-5. Análisis del Resultado del Mercado Diarios teniendo en cuenta Previsiones y las tecnologías involucradas en el precio [Universidad]
+4. 
+  - [FRBS](https://github.com/ekergy/priceprofor/wiki/FRBS)
 
-6. Base de datos de los agentes de mercado [Productores y Compradores]
+5. Base de datos de las tecnologías involucradas en el precio de casación [Tecnologías y Precios]
 
-7. Análisis de cada agente de mercado y sus ofertas
+6. Análisis del Resultado del Mercado Diarios teniendo en cuenta Previsiones y las tecnologías involucradas en el precio [Universidad]
 
-8. Métodos de Previsión y Predicción del precio del Mercado Diario
+7. Base de datos de los agentes de mercado [Productores y Compradores]
 
-9. Estratégias de Compra y venta a seguir y informes de resultados
+8. Análisis de cada agente de mercado y sus ofertas
 
-10. Mercados de Futuros y contratación Bilateral
+9. Métodos de Previsión y Predicción del precio del Mercado Diario
+
+10. Estratégias de Compra y venta a seguir y informes de resultados
+
+11. Mercados de Futuros y contratación Bilateral
 
 ## Sistema de información de **Priceprofor**
 
