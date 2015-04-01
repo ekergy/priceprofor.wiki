@@ -25,7 +25,7 @@ El Mercado Minorista es donde entran las comercializadoras y los tomadores de co
 3. Análisis del Precio del Mercado Diario de Electricidad como serie Histórica [Redes Neuronales ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN). El codigo del paquete ARNN para R esta disponible en la seccion de descargas. Y en este enlace se explica como se ha utilizado el metodo 
 [ARNN aplicado] (/ekergy/priceprofor/wiki/ARNN%20Mercado%20Diario%20Electrico) al mercado
 
-4. Análisis del Precio del Mercado Eléctrico de Electricidad con metodología multi-variable [FRBS](https://github.com/ekergy/priceprofor/wiki/FRBS). Es decir, métodos de lógica difusa usando el precio mas otras variables, mejorando así el error predictivo. Se separa el conjunto de datos en entrenamiento y prueba, y se crea un modelo que posteriormente se empleara como función para la predicción de precios a futuro.
+4. Análisis del Precio del Mercado Eléctrico de Electricidad con metodología multi-variable [Fuzzy Rule-Based Systems FRBS](https://github.com/ekergy/priceprofor/wiki/FRBS). Es decir, métodos de lógica difusa usando el precio mas otras variables, mejorando así el error predictivo. Se separa el conjunto de datos en entrenamiento y prueba, y se crea un modelo que posteriormente se empleara como función para la predicción de precios a futuro.
 
 5. Base de datos de las tecnologías involucradas en el precio de casación [Tecnologías y Precios]
 
