@@ -19,18 +19,13 @@ El Mercado Minorista es donde entran las comercializadoras y los tomadores de co
 
 1. Identificar [fuentes de datos](/ekergy/priceprofor/wiki/Fuentes%20de%20datos) disponibles con los resultados de los mercado y otros datos de interés.
    
-2. Análisis del Precio del Mercado Diario de Electricidad como serie Histórica [Alisado Exponencial HWTES](/ekergy/priceprofor/wiki/HWTES%20Holt-Winters%20Triple%20Exponential%20Smoothing) . Y en este enlace se explica como se ha utilizado el metodo 
+2. Análisis del Precio del Mercado Diario de Electricidad como serie Histórica [Alisado Exponencial HWTES](https://github.com/ekergy/priceprofor/wiki/HWTES). Y en este enlace se explica como se ha utilizado el metodo 
 [HWTES aplicado al mercado](/ekergy/priceprofor/wiki/HWTES%20Mercado%20Diario%20Electrico)
 
-  - [HWTES](https://github.com/ekergy/priceprofor/wiki/HWTES)
-
-3. Análisis del Precio del Mercado Diario de Electricidad como serie Histórica [Redes Neuronales ARNN](/ekergy/priceprofor/wiki/ARNN%20Auto%20Regressive%20Neural%20Network) El codigo del paquete ARNN para R esta disponible en la seccion de descargas. Y en este enlace se explica como se ha utilizado el metodo 
+3. Análisis del Precio del Mercado Diario de Electricidad como serie Histórica [Redes Neuronales ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN). El codigo del paquete ARNN para R esta disponible en la seccion de descargas. Y en este enlace se explica como se ha utilizado el metodo 
 [ARNN aplicado al mercado](/ekergy/priceprofor/wiki/ARNN%20Mercado%20Diario%20Electrico)
 
-  - [ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN)
-
-4. 
-  - [FRBS](https://github.com/ekergy/priceprofor/wiki/FRBS)
+4. Análisis del Precio del Mercado Electrico de Electricidad con metodología multivariable [FRBS](https://github.com/ekergy/priceprofor/wiki/FRBS). Es decir, usando el precio mas otras variables.
 
 5. Base de datos de las tecnologías involucradas en el precio de casación [Tecnologías y Precios]
 
