@@ -4,7 +4,12 @@
 
 * [reeinfosys][reeinfosys]: 
   Componente relativa a la gestión y explotación de los datos liberados por el Operador de Sistema Español.
-  
+
+* [unidadesinfosys][unidadesinfosys]: 
+  La Información disponibilizada para las unidades de producción no esta centralizada. Aquí pretendemos gestionar
+  dos tipos de información distinta: Unidades de producción y las ofertas que realizan. Hay que rellenar la
+  información con varias fuentes.
+
 * [reninfosys][reninfosys]: 
   Componente relativa a la gestión y explotación de los datos liberados por el Operador de Sistema Portugués. __COMPONENTE POR DESARROLLAR__ para los interesados ver [proyectos] o contactar responsable del repositorio.
 
@@ -17,6 +22,7 @@
 
 [omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
 [reeinfosys]:https://github.com/ekergy/priceprofor/wiki/reeinfosys
+[unidadesinfosys]:https://github.com/ekergy/priceprofor/wiki/unidadesinfosys
 [reninfosys]:https://github.com/ekergy/priceprofor/wiki/reninfosys
 [priceproforsys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
 [proyectos]:https://github.com/ekergy/priceprofor/wiki/proyectos
