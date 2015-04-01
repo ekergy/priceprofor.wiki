@@ -18,7 +18,7 @@ real.val <- matrix(frbsData$GasFurnance.dt[205 : 292, 3], ncol = 1)
 range.data <- matrix(c(-2.716, 2.834, 45.6, 60.5, 45.6, 60.5), nrow=2)
 
 ##### Set the method and its parameters
-###### Establecemos el método y sus parámetros, por ejemplo , utilizamos el método de agrupación sustractivo que maneja las tareas de regresión
+###### Establecemos el método y sus parámetros, por ejemplo , utilizamos el método de agrupación sustractivo SBC que maneja las tareas de regresión
 method.type <- "SBC"
 
 control <- list(r.a = 0.5, eps.high = 0.5, eps.low = 0.15, name = "Sim-0")
