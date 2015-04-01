@@ -16,7 +16,7 @@ Siendo un proyecto opensource la tecnologia a usar será opensource. Cualquier c
 
 Se ha realizado un estudio usando técnicas ARIMA y similares. [en breve disponibilizaremos los papers realizados].
 
-#### HWTES:
+#### HWTES (alisado exponencial)
 
 Se ha estudiado el Método Académico de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing).
 
@@ -32,19 +32,23 @@ Se ha aplicado [este modelado](ARNN Mercado Diario Electrico) a los precios del 
 
 > Propuesta de trabajo: Aplicar el método de [ARNN Mercado Diario Electrico](ARNN Mercado Diario Electrico) con las variables de Mercado de Tecnologías Demanda y otras que se puedan considerar importantes.
 
+#### Modelo de Lógica difusa:
+La idea para este método es construir reglas difusas coherentes con el funcionamiento del mercado para definir funciones de base para el modelado y cálculo de previsiones del Mercado Diario.
+
+> Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
+
+
 ## Proyectos en Incubadora
 
 -----------------------------------
 ### Explotación visual de los datos:
 Las componentes de omieinfosys, reeinfosys priceproforsys y modellingsys estan desarrollados con un CLI y API y permiten consultar información aggregada y desglosada. Estos proyectos estan más orientados al desarrollo sobre estas APIs y CLIs. Eis un listado de algunos que ya tenemos en incudora
 
-
 #### Mapa de calor de los precios horarios del Mercado Diario
 * Mapa de calor del volumen en energia y precio de los resultado horarios
 * Mapa de calor del volumen en energia y precio de los resultado aggregados por dia
 * Mapa de calor del volumen en energia y precio de los resultado aggregados por semana
 * Mapa de calor del volumen en energia y precio de los resultado aggregados por mes
-
 
 #### Visualización del Mix de Energia en el Mercado Diario
 Construción de Graficos de barras y de graficos de tartas.
@@ -75,11 +79,6 @@ Ya tenemos 3 estudios realizados pero hasta ahora solamente se ha considerado el
 Este problema solo esta en formulación pero la idea para este método es construir una métrica que nos permita comparar días similares y construir previsiones de mercado usando combinaciones lineales de dichos días.
 
 > Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
-
-#### Modelo de Lógica difusa:
-Este problema solo esta en formulación pero la idea para este método es construir reglas difusas coherentes con el funcionamiento del mercado para definir funciones de base para el modelado y cálculo de previsiones del Mercado Diario.
-
-> Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contate con <Hugo Marr​ão>(hmarrao@ekergy.es).
 
 #### Algoritmo Genético y optimización:
 Este problema solo está en formulación pero la idea esta relacionada con el modelo de Logica difusa. La evolucion de cada función base de precio para las tecnologías en el Mercado Diario, son distintas para hora. Con esta analise se pretende establecer una métrica que permita entender esta evolución en el Mercado al largo del historico.
