@@ -13,21 +13,21 @@ real.val <- matrix(frbsData$GasFurnance.dt[205 : 292, 3], ncol = 1)
 
 range.data<-matrix(c(-2.716, 2.834, 45.6, 60.5, 45.6, 60.5), nrow=2)
 
-###### Set the method and its parameters
+##### Set the method and its parameters
 method.type <- "SBC"
 
 control <- list(r.a = 0.5, eps.high = 0.5, eps.low = 0.15, name = "Sim-0")
 
-###### Generate fuzzy model
+##### Generate fuzzy model
 object <- frbs.learn(data.train, range.data, method.type, control)
 
-###### Fitting step
+##### Fitting step
 res.fit <- predict(object, data.fit)
 
-###### Predicting step
+##### Predicting step
 res.test <- predict(object, data.tst)
 
-###### Error calculation
+##### Error calculation
 y.pred <- res.test
 
 y.real <- real.val
@@ -56,7 +56,7 @@ print("Error Measurement: ")
 
 print(err) 
 
-###### Comparing between simulation and real data
+##### Comparing between simulation and real data
 op <- par(mfrow = c(2, 1))
 
 x1 <- seq(from = 1, to = nrow(res.fit))
@@ -76,3 +76,4 @@ plot(x2, result.test[, 1], col="red", main = "Gas Furnance: Predicting phase (th
 lines(x2, result.test[, 2], col="blue", type = "l")
 
 par(op)
+
