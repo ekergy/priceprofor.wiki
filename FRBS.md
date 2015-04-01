@@ -4,7 +4,7 @@ Este método se basa en la lógica difusa y queremos resolver el problema por re
 
 ##### Input data
 ###### Datos de entrada. Usa el conjunto de datos GasFurnance.dt para luego dividir los datos en dos conjuntos, uno de entrenamiento data.train y otro conjunto de datos de prueba data.tst.
-data(frbsData)
+> data(frbsData)
 
 > data.train <- frbsData$GasFurnance.dt[1 : 204, ]
 
