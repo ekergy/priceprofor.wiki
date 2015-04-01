@@ -42,7 +42,7 @@ La idea para este método es construir reglas difusas coherentes con el funciona
 -----------------------------------
 ## Proyectos en Incubadora
 
-### Explotación visual de los datos:
+#### Explotación visual de los datos:
 Las componentes de omieinfosys, reeinfosys priceproforsys y modellingsys estan desarrollados con un CLI y API y permiten consultar información aggregada y desglosada. Estos proyectos estan más orientados al desarrollo sobre estas APIs y CLIs. Eis un listado de algunos que ya tenemos en incudora
 
 #### Mapa de calor de los precios horarios del Mercado Diario
@@ -61,18 +61,17 @@ Construción de Graficos de barras y de graficos de tartas.
 #### Sistema de Analytics para el mercado:
 Pretendemos adicionar cálculos de Business Analytics (ej: agregado de volumen en dinero ...) para realizar estudios y informes con lo datos del mercado. La idea aqui es definir un modelo para los datos de priceprofor dentro del formato [OLAP](http://en.wikipedia.org/wiki/Online_analytical_processing).
 
-
-### Integración de datos de las Unidades de producción:
+---------------------------------------------------
+## Integración de datos de las Unidades de producción:
 > Este proyecto contiene una componente de investigación que ya esta en marcha pero aún falta madurar el conocimiento para que podamos integrar los datos de una forma coherente con los sistemas de información de priceprofor.
 * El listado de unidades de producción esta disponible en la web de REE.
 * Los datos de las unidades de producción son disponibilizados en 3 meses de retraso en la web de OMIE.
 * La componente portuguesa del mercado disponibiliza dichos datos con 3 dias de retraso en la web de la REN.
-
 * Descarga y actualizacion automatica de los datos disponibles.
 * Desarrollo del Backend para una CLI y API de disponibilización de los datos.
 
 ---------------------------------------------------
-### Explotación de técnicas de modelación/prevision:
+## Explotación de técnicas de modelación/prevision:
 Estudiar tecnicas académicas para la modelación y prevision de los resultados del mercado diario.
 Ya tenemos 3 estudios realizados pero hasta ahora solamente se ha considerado el precio como una serie temporal. La realidad es distintas y buscamos integrar los datos de producción y demanda para modelar el precio. Con el modelo construido se procura realizar previsiones de los resultados del mercado.
 
@@ -86,19 +85,18 @@ Este problema solo está en formulación pero la idea esta relacionada con el mo
 
 > Propuesta de trabajo: Ekergy tiene mucho interés en construir este modelo para una formulación del problema contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
 
-
 ----------------------
 ## Proyectos en Marcha
 
-### Generador de combinaciones de mercado, mediante distribuiciones empiricas, usando la tecnica de los vecinos.
+#### Generador de combinaciones de mercado, mediante distribuiciones empiricas, usando la tecnica de los vecinos.
 Este proyecto 
 
-### Estudio de Conjuntos difusos aplicados a los resultados del Mercado Diario.
+#### Estudio de Conjuntos difusos aplicados a los resultados del Mercado Diario.
 
-### Disponibilización de los datos de mercado agregados en FI-WARE CKAN.
+#### Disponibilización de los datos de mercado agregados en FI-WARE CKAN.
 
-### Disponibilización del software en el openstack de FI-WARE lab.
+#### Disponibilización del software en el openstack de FI-WARE lab.
 
-### Definición de los requisitos del proyecto priceprofor para fase beta.
-* 
+#### Definición de los requisitos del proyecto priceprofor para fase beta.
+
 
