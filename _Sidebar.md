@@ -4,11 +4,11 @@
 * [Componentes][componentes]
   - [omieinfosys](https://github.com/ekergy/priceprofor/wiki/omieinfosys)
   - [reeinfosys](https://github.com/ekergy/priceprofor/wiki/reeinfosys)
-  - [reninfosys](https://github.com/ekergy/priceprofor/wiki/reninfosys)
   - [unidadesinfosys](https://github.com/ekergy/priceprofor/wiki/unidadesinfosys)
   - [priceproforsys](https://github.com/ekergy/priceprofor/wiki/priceproforsys)
   - [modellingsys](https://github.com/ekergy/priceprofor/wiki/modellingsys)
   - [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos)
+  - [reninfosys](https://github.com/ekergy/priceprofor/wiki/reninfosys)
 * [Datos][datosdelmercadodiario]
   - [omieinfosysdata]
   - [reeinfosysdata]
