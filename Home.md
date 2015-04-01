@@ -31,13 +31,13 @@ El Mercado Minorista es donde entran las comercializadoras y los tomadores de co
 
 6. Base de datos de los agentes de mercado [Productores y Compradores]
 
-7. Análisis de cada agente de mercado y sus ofertas [¿?¿?¿?¿?];
+7. Análisis de cada agente de mercado y sus ofertas
 
-8. Métodos de Previsión y Predicción del precio del Mercado Diario  [¿?¿?¿?¿?¿?¿?¿]
+8. Métodos de Previsión y Predicción del precio del Mercado Diario
 
-9. Estratégias de Compra y venta a seguir y informes de resultados  [¿?¿?¿?¿?¿?¿?¿]
+9. Estratégias de Compra y venta a seguir y informes de resultados
 
-10. Mercados de Futuros y contratación Bilateral [¿?¿?¿?¿?¿?¿?¿]
+10. Mercados de Futuros y contratación Bilateral
 
 ## Sistema de información de **Priceprofor**
 
