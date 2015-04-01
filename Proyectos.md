@@ -16,7 +16,7 @@ Siendo un proyecto opensource la tecnologia a usar será opensource. Cualquier c
 
 Se ha realizado un estudio usando técnicas ARIMA y similares. [en breve disponibilizaremos los papers realizados].
 
-#### HTWS:
+#### HWTES:
 
 Se ha estudiado el Método Académico de [HWTES Holt-Winters Triple Exponential Smoothing](HWTES Holt-Winters Triple Exponential Smoothing).
 
