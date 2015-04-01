@@ -13,8 +13,8 @@
   - [reeinfosysdata]
   - [priceprofordata]
 * [Modelos][modelos]
-  - [HWTES]
-  - [ARNN]
+  - [HWTES](https://github.com/ekergy/priceprofor/wiki/HWTES)
+  - [ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN)
 * [Proyectos][Proyectos]
 
 * [OtrosProyectos][OtrosProyectos]
