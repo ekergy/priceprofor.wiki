@@ -10,7 +10,6 @@
   - [modellingsys](https://github.com/ekergy/priceprofor/wiki/modellingsys)
   - [mibelcalendarsys](https://github.com/ekergy/priceprofor/wiki/mibelcalendarsys)
   - [hidrometeosys](https://github.com/ekergy/priceprofor/wiki/hidrometeosys)
-  - [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos)
 * [Datos][datosdelmercadodiario]
   - [omieinfosysdata]
   - [reeinfosysdata]
