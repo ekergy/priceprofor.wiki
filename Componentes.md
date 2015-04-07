@@ -1,5 +1,7 @@
 ### Componentes del sistema de información:
 
+Tenemos varios sistemas de información de donde extraemos los datos del mercado eléctrico, dado que existen varias fuentes distintas, que pretendemos unificar, para tener una información mas completa
+
 #### [omieinfosys]:
 
 Información disponibilizada por el **Operador de Mercado**. Procesamos la información en energía producida por tecnologías y precio del mercado diario, que además fija los valores del precio para los futuros negociados en otros mercados financieros.
