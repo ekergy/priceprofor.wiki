@@ -1,3 +1,5 @@
+Aqui presentamos un ejemplo base de aplicacion del metodo FuzzyLogic a series temporales
+
 Este método se basa en la lógica difusa y queremos resolver el problema por regresion. El paquete de R de nombre FRBS implementa reglas de lógica difusa que usaremos para predecir el precio del mercado eléctrico diario. Aquí exponemos un ejemplo sencillo usando como conjunto de datos GasFurnance.dt que contiene dos variables de entrada y una variable de salida. Es importante entender paso a paso el problema, por lo que iremos comentando las lineas
 
 > library(frbs)
