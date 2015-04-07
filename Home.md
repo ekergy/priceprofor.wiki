@@ -110,7 +110,7 @@ Usando el sistema de información de priceprofor pretendemos verificar si de ver
 También poder evaluar los efectos en el mercado por si una gran parte de los consumidores tuviera un contrato de este tipo (100%).
 Este estudio tiene la posibilidad de usar heramientas como el el smedashboard y smecoop.
 
-----------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------
 [omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
 [reeinfosys]:https://github.com/ekergy/priceprofor/wiki/reeinfosys
 [reninfosys]:https://github.com/ekergy/priceprofor/wiki/reninfosys
