@@ -4,4 +4,4 @@ http://priceprofor-ekergy.rhcloud.com/index.html
 
 Clicando en "Descarga de Datos" accedemos a un selector de campos a elegir y descargar a fichero
 
-http://priceprofor-ekergy.rhcloud.com/index.html
+http://priceprofor-ekergy.rhcloud.com/omieinfosysSPA/DataFileGenerator.html
