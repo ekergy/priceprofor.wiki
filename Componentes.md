@@ -21,7 +21,7 @@ La Información disponibilizada para las unidades de producción no esta central
 Más información y especificaciones en [unidadesinfosys].
 
 #### [reninfosys]:
-reninfosys: Componente relativa a la gestión y explotación de los datos liberados por el Operador de Sistema Portugués. COMPONENTE POR DESARROLLAR para los interesados ver proyectos o contactar responsable del repositorio.
+Componente relativa a la gestión y explotación de los datos liberados por el Operador de Sistema Portugués. COMPONENTE POR DESARROLLAR para los interesados ver proyectos o contactar responsable del repositorio.
 
 #### [priceproforsys]:
 La Información de esta componente depende de los sistemas definidos anteriormente.
