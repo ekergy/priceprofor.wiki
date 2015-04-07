@@ -37,5 +37,3 @@
 [reeinfosysdata]: https://github.com/ekergy/priceprofor/wiki/reeinfosysdata
 [priceproforsysdata]: https://github.com/ekergy/priceprofor/wiki/priceprofordata
 [OtrosProyectos]: https://github.com/ekergy/priceprofor/wiki/Paginas-y-Proyectos-Interesantes
-
-[FuzzyLogic] : https://github.com/ekergy/priceprofor/wiki/FuzzyLogic
