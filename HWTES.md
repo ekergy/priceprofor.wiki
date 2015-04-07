@@ -1,3 +1,5 @@
+Aqui presentamos un ejemplo base de aplicacion del metodo HWTES a series temporales
+
 ### HOLT-WINTERS (METODO) ###
 
 Como ejemplo tomaremos el archivo .dat siguiente, que contiene las ventas mensuales de una tienda de recuerdos en un centro turístico de playa en Queensland, Australia, en enero 1987 hasta diciembre 1993. Podemos leer los datos en R, escribiendo
