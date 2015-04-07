@@ -30,6 +30,8 @@ La idea es uniformizar lo máximo de información y centralizarla para realizar 
 #### [modellingsys]:
 Esta componente permite realizar estudios comparativos entre los modelos y los metodos predictivos que se incorporan en el proyecto. La idea es poder realizar comparativas y incluso combinaciones de los metodos estudiados. Además de realizar un back-testing a los modelos por forma que distintos modelos sean comparables y obtener un sistema de predicciones consistente y coherente para el Mercado Diario de Electricidad.
 
+Más información y especificaciones en [modellingsys].
+
 #### [mibelcalendarsys]
 Diferenciación entre día laborable y festivo (Calendario y laboralidad en el Mibel). Esta componente aún no ha sido desarrollada ya que solamente hemos realizado estudios con la parte Española del mercado. Pero es interesante referenciar dicha componente ya que podrá ser muy util en trabajos futuros.
 
