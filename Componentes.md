@@ -20,18 +20,18 @@ La Información disponibilizada para las unidades de producción no esta central
 
 Más información y especificaciones en [unidadesinfosys].
 
-#### [mibelcalendarsys]
-Diferenciación entre día laborable y festivo (Calendario y laboralidad en el Mibel). Esta componente aún no ha sido desarrollada ya que solamente hemos realizado estudios con la parte Española del mercado. Pero es interesante referenciar dicha componente ya que podrá ser muy util en trabajos futuros.
-
-#### [hidrometeosys]
-Datos Hidrologicos y Meteorologicos: Información de Temperatura, reservas Hidráulicas. Esta componente aún no ha sido desarrollada. Hace falta conseguir fuentes para esta información y realizar estudios para saber de como integrarla con los resultados del Mercado Diario.
-
 #### [priceproforsys]:
 La Información de esta componente depende de los sistemas definidos anteriormente.
 La idea es uniformizar lo máximo de información y centralizarla para realizar los estudios necesarios y realizar previsiones y predicciones para el Mercado de Electricidad. Esta componente es el punto de partida para los estudios realizados.
 
 #### [modellingsys]:
 Esta componente permite realizar estudios comparativos entre los modelos y los metodos predictivos que se incorporan en el proyecto. La idea es poder realizar comparativas y incluso combinaciones de los metodos estudiados. Además de realizar un back-testing a los modelos por forma que distintos modelos sean comparables y obtener un sistema de predicciones consistente y coherente para el Mercado Diario de Electricidad.
+
+#### [mibelcalendarsys]
+Diferenciación entre día laborable y festivo (Calendario y laboralidad en el Mibel). Esta componente aún no ha sido desarrollada ya que solamente hemos realizado estudios con la parte Española del mercado. Pero es interesante referenciar dicha componente ya que podrá ser muy util en trabajos futuros.
+
+#### [hidrometeosys]
+Datos Hidrologicos y Meteorologicos: Información de Temperatura, reservas Hidráulicas. Esta componente aún no ha sido desarrollada. Hace falta conseguir fuentes para esta información y realizar estudios para saber de como integrarla con los resultados del Mercado Diario.
 
 -----------------------------------------------------------------------------------
 [omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
