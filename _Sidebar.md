@@ -20,9 +20,8 @@
   - [ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN)
   - [FuzzyLogic](https://github.com/ekergy/priceprofor/wiki/FuzzyLogic)
 * [Proyectos][Proyectos]
-
 * [OtrosProyectos][OtrosProyectos]
-
+----------------------------------------------------------------------------------------------------
 [rtd]: http://priceprofor.readthedocs.org/en/latest/
 [documentacion]: https://github.com/ekergy/priceprofor/wiki/documentacion
 [componentes]: https://github.com/ekergy/priceprofor/wiki/componentes
