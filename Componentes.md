@@ -32,3 +32,14 @@ La idea es uniformizar lo máximo de información y centralizarla para realizar 
 
 #### [modellingsys]:
 Esta componente permite realizar estudios comparativos entre los modelos y los metodos predictivos que se incorporan en el proyecto. La idea es poder realizar comparativas y incluso combinaciones de los metodos estudiados. Además de realizar un back-testing a los modelos por forma que distintos modelos sean comparables y obtener un sistema de predicciones consistente y coherente para el Mercado Diario de Electricidad.
+
+-----------------------------------------------------------------------------------
+[omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
+[reeinfosys]:https://github.com/ekergy/priceprofor/wiki/reeinfosys
+[reninfosys]:https://github.com/ekergy/priceprofor/wiki/reninfosys
+[unidadesinfosys]:https://github.com/ekergy/priceprofor/wiki/unidadesinfosys
+[mibelcalendarsys]:https://github.com/ekergy/priceprofor/wiki/mibelcalendarsys
+[hidrometeosys]:https://github.com/ekergy/priceprofor/wiki/hidrometeosys
+[priceproforsys]:https://github.com/ekergy/priceprofor/wiki/priceproforsys
+[modellingsys]:https://github.com/ekergy/priceprofor/wiki/modellingsys
+[proyectos]:https://github.com/ekergy/priceprofor/wiki/proyectos
