@@ -19,7 +19,7 @@
 * [Modelos][modelos]
   - [HWTES](https://github.com/ekergy/priceprofor/wiki/HWTES)
   - [ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN)
-  - [FRBS](https://github.com/ekergy/priceprofor/wiki/FRBS)
+  - [FRBS](https://github.com/ekergy/priceprofor/wiki/FuzzyLogic)
 * [Proyectos][Proyectos]
 
 * [OtrosProyectos][OtrosProyectos]
