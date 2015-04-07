@@ -19,7 +19,7 @@
 * [Modelos][modelos]
   - [HWTES](https://github.com/ekergy/priceprofor/wiki/HWTES)
   - [ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN)
-  - [FuzzyLogic](https://github.com/ekergy/priceprofor/wiki/FRBS)
+  - [FuzzyLogic](https://github.com/ekergy/priceprofor/wiki/FuzzyLogic)
 * [Proyectos][Proyectos]
 
 * [OtrosProyectos][OtrosProyectos]
@@ -37,3 +37,5 @@
 [reeinfosysdata]: https://github.com/ekergy/priceprofor/wiki/reeinfosysdata
 [priceproforsysdata]: https://github.com/ekergy/priceprofor/wiki/priceprofordata
 [OtrosProyectos]: https://github.com/ekergy/priceprofor/wiki/Paginas-y-Proyectos-Interesantes
+
+[FuzzyLogic] : https://github.com/ekergy/priceprofor/wiki/FuzzyLogic
