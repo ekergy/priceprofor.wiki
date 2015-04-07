@@ -1,4 +1,4 @@
-## Componentes del sistema de información priceprofor:
+### Componentes del sistema de información:
 
 #### [omieinfosys]:
 
