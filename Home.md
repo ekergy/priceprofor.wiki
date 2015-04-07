@@ -82,8 +82,6 @@ El sistema de información de Priceprofor esta dividido en varias componentes.
 * [modellingsys][modellingsys]: 
   __EN DESARROLLO__
 
-Más información y especificaciones en [modellingsys].
-
 * [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos).
 
 ---------------------------------------------------------------------------------------------------
