@@ -82,7 +82,7 @@ El sistema de información de Priceprofor esta dividido en varias componentes.
 * [modellingsys][modellingsys]: 
   __EN DESARROLLO__
 
-* [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos).
+* [proyectos](https://github.com/ekergy/priceprofor/wiki/proyectos)
 
 ---------------------------------------------------------------------------------------------------
 [omieinfosys]:https://github.com/ekergy/priceprofor/wiki/omieinfosys
@@ -96,7 +96,7 @@ El sistema de información de Priceprofor esta dividido en varias componentes.
 #### Disponibilizar los datos manejados con formato OPEN-Data:
 Ya tenemos metodología y los datos se pueden descargar fácilmente con la aplicación o usando directamente nuestra base de datos Mongodb. No falta crear la pagina y los procesos automatizados para que esta información este accesible dentro del formato Standard de Open-Data definido por la unión europea: http://open-data.europa.eu/en/data/
 
-> Propuesta de trabajo: Todos aquello que estén interesados en colaborar contacte con <Hugo Marr​ão>(hmarrao@ekergy.es).
+> Propuesta de trabajo: Todos aquello que estén interesados en colaborar contacte con <Hugo Marr​ão>(hmarrao@ekergy.es)
 
    
 ## Priceprofor2:
