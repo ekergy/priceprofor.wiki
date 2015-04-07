@@ -33,5 +33,6 @@
 [datosdelmercadodiario]: https://github.com/ekergy/priceprofor/wiki/Fuentes-de-Datos-y-otras-informaciones
 [omieinfosysdata]: https://github.com/ekergy/priceprofor/wiki/omieinfosysdata
 [reeinfosysdata]: https://github.com/ekergy/priceprofor/wiki/reeinfosysdata
+[priceprofordata]: https://github.com/ekergy/priceprofor/wiki/priceprofordata
 [priceproforsysdata]: https://github.com/ekergy/priceprofor/wiki/priceprofordata
 [OtrosProyectos]: https://github.com/ekergy/priceprofor/wiki/Paginas-y-Proyectos-Interesantes
