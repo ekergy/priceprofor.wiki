@@ -1,3 +1,7 @@
+Pagina dedicada al metodo ARNN para los datos de precios
+
+Para información complementaria (didactica del ARNN) se puede consultar [aqui](ARNN_didactico)
+
 Aqui presentamos un ejemplo base de aplicacion del metodo ARNN a series temporales
 
 ### ARNN (METODO) ###
