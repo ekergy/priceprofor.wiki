@@ -15,7 +15,7 @@
   - [reeinfosysdata]
   - [priceprofordata]
   - [mongodb](https://github.com/ekergy/priceprofor/wiki/mongodb)
-* [Modelos][modelos]
+* Modelos
   - [HWTES](https://github.com/ekergy/priceprofor/wiki/HWTES)
   - [ARNN](https://github.com/ekergy/priceprofor/wiki/ARNN)
   - [FuzzyLogic](https://github.com/ekergy/priceprofor/wiki/FuzzyLogic)
