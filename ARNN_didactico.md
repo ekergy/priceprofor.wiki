@@ -1,5 +1,6 @@
 Aqui presentamos un ejemplo base de aplicacion del metodo ARNN a series temporales
 
+https://www.researchgate.net/profile/Juan_Velasquez8/publications
 ### ARNN (METODO) ###
 
 Las redes neuronales autorregresivas ARNN se obtienen al considerar la fusión de un modelo lineal
